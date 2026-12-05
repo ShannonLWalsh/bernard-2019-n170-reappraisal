@@ -1,8 +1,14 @@
 # From Inversion Effects to Objectification — methodological reappraisal (revised preprint)
 
+**Repository:** https://github.com/ShannonLWalsh/bernard-2019-n170-reappraisal/
+
 **Author:** Shannon L. Walsh · ORCID [0009-0009-7755-0223](https://orcid.org/0009-0009-7755-0223)
 
 A self-contained methodological commentary on Bernard et al. (2019), *Personality and Social Psychology Bulletin* 45(1), 16–36. [Original paper DOI](https://doi.org/10.1177/0146167218775690).
+
+## Latest v1.3 submission PDF: repository-linked
+
+The title page of the manuscript now includes the clickable public repository URL in an **Open materials and reproducibility** statement. Scientific findings, source citations, ORCID, and the end-of-paper AI assistance disclosure are unchanged.
 
 ## What's new in this pre-submission revision (v1.3)
 

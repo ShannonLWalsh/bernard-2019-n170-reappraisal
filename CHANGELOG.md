@@ -9,3 +9,8 @@
 - Bayesian threshold and prior anchor clarified; H1 original versus relative-comparison hypotheses separated.
 - Remaining model-identity inconsistency fixed; references now expose DOI and supplement URLs.
 - Checked that there is no DOI identifying an older version of the commentary.
+
+## v1.3 repository-link update (2026-12-05)
+
+- Added the confirmed public GitHub repository URL to the PDF title page as a clickable open-materials statement. No scientific content was revised.
+- Synchronized LaTeX source, release PDF and manifest.
